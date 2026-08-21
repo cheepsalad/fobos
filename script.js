@@ -96,7 +96,7 @@ async function updateFooter() {
     const cssDate = results.CSS || 'н/д';
     const jsDate = results.JS || 'н/д';
 
-    footer.textContent = `HTML: ${htmlDate} | CSS: ${cssDate} | JS: ${jsDate} © botcott`
+    footer.textContent = `HTML: ${htmlDate} | CSS: ${cssDate} | JS: ${jsDate} © botcott & greenlettuce`;
 }
 // FOOTER-End
 
